@@ -1,0 +1,12 @@
+# app-ads.txt for PhoeniXobri
+# Documentation: https://iabtechlab.com/standards/app-ads-txt/
+# Replace the publisher ID below with your actual AdMob publisher ID.
+# Format: domain, publisher-id, relationship, certification-authority-id
+# Relationship: DIRECT or RESELLER
+# Certification authority ID for Google is: f08c47fec0942fa0
+
+# Google AdMob
+
+google.com, pub-4892143964299370, DIRECT, f08c47fec0942fa0
+
+# Add additional ad partners below in the same format if used.
